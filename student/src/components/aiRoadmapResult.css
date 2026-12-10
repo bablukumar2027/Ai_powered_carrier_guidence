@@ -1,0 +1,82 @@
+/* MAIN WRAPPER */
+.roadmap-container {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* HEADINGS */
+.roadmap-headline {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.roadmap-summary {
+  font-size: 16px;
+  color: #444;
+}
+
+/* SECTION CARDS → responsive horizontal layout */
+.section-card {
+  background: #ffffff;
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  flex: 1;
+  min-width: 300px;         /* important: makes it wrap */
+}
+
+/* Horizontal grouping for ALL cards */
+.roadmap-container {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Make ALL section cards appear in horizontal rows */
+.roadmap-container > .section-card {
+  display: block;
+}
+
+/* WRAP CARDS: Add a flex-wrapper around cards */
+.roadmap-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* TEXT IMPROVEMENT */
+.section-card h2 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.section-card h4 {
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-size: 16px;
+  color: #222;
+}
+
+/* LIST STYLING */
+.section-card ul {
+  padding-left: 18px;
+}
+
+.motivation-box {
+  background: #e7f1ff;
+  border-left: 5px solid #4a73ff;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .roadmap-container {
+    flex-direction: column;
+  }
+
+  .section-card {
+    min-width: 100% !important;
+  }
+}

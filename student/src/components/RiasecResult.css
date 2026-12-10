@@ -1,0 +1,257 @@
+/* RiasecResult.css - Professional Result Display */
+
+.riasec-result {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    border: 1px solid #f1f3f5;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.7;
+}
+
+/* Header */
+.riasec-result h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2b2d42;
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #edf2f7;
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+}
+
+/* Personality Code Highlight */
+.riasec-result h1 strong {
+    color: #4361ee;
+    background: linear-gradient(120deg, #4361ee22 0%, #4361ee11 100%);
+    padding: 4px 16px;
+    border-radius: 8px;
+    margin-left: 8px;
+}
+
+/* Section Headers */
+.riasec-result h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2b2d42;
+    margin: 28px 0 12px 0;
+    display: flex;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.riasec-result h3:before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background: #4361ee;
+    border-radius: 50%;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+/* Paragraphs */
+.riasec-result p {
+    font-size: 16px;
+    color: #4a5568;
+    margin: 8px 0 16px 0;
+    padding: 12px 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border-left: 3px solid #4361ee;
+}
+
+/* Strong text within paragraphs */
+.riasec-result p strong {
+    color: #2b2d42;
+    font-weight: 600;
+}
+
+/* Lists */
+.riasec-result ul {
+    list-style: none;
+    margin: 12px 0 24px 0;
+    padding: 0;
+}
+
+.riasec-result li {
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    color: #4a5568;
+    font-size: 16px;
+    position: relative;
+    padding-left: 40px;
+    transition: none;
+}
+
+/* Custom list markers */
+.riasec-result li:before {
+    content: "";
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    background: #4361ee;
+    border-radius: 50%;
+}
+
+/* Special styling for strengths */
+.riasec-result h3:nth-of-type(4) + ul li {
+    background: #f0f9ff;
+    border-color: #90cdf4;
+}
+
+.riasec-result h3:nth-of-type(4) + ul li:before {
+    background: #3182ce;
+}
+
+/* Special styling for weaknesses */
+.riasec-result h3:nth-of-type(5) + ul li {
+    background: #fff5f5;
+    border-color: #fc8181;
+}
+
+.riasec-result h3:nth-of-type(5) + ul li:before {
+    background: #e53e3e;
+}
+
+/* Special styling for careers */
+.riasec-result h3:nth-of-type(7) + ul li {
+    background: #f0fff4;
+    border-color: #9ae6b4;
+}
+
+.riasec-result h3:nth-of-type(7) + ul li:before {
+    background: #38a169;
+}
+
+/* Recommended Stream section */
+.riasec-result h3:nth-of-type(6) {
+    margin-top: 36px;
+    padding-top: 20px;
+    border-top: 2px solid #edf2f7;
+}
+
+.riasec-result h3:nth-of-type(6) + p {
+    background: linear-gradient(135deg, #4361ee11 0%, #4361ee05 100%);
+    border-left: 3px solid #4361ee;
+    font-size: 17px;
+    font-weight: 500;
+    color: #2b2d42;
+}
+
+.riasec-result h3:nth-of-type(6) + p + p {
+    background: #f8f9fa;
+    font-style: italic;
+    color: #718096;
+}
+
+/* Notes section */
+.riasec-result h3:nth-of-type(8) {
+    margin-top: 36px;
+    padding-top: 20px;
+    border-top: 2px solid #edf2f7;
+}
+
+.riasec-result h3:nth-of-type(8) + p {
+    background: #fff9db;
+    border-left: 3px solid #f6ad55;
+    font-style: italic;
+    color: #744210;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .riasec-result {
+        padding: 24px 20px;
+        margin: 16px;
+        border-radius: 16px;
+    }
+    
+    .riasec-result h1 {
+        font-size: 24px;
+        margin-bottom: 24px;
+        padding-bottom: 16px;
+    }
+    
+    .riasec-result h3 {
+        font-size: 18px;
+        margin: 24px 0 10px 0;
+    }
+    
+    .riasec-result p,
+    .riasec-result li {
+        font-size: 15px;
+        padding: 10px 14px;
+    }
+    
+    .riasec-result li {
+        padding-left: 36px;
+    }
+    
+    .riasec-result li:before {
+        left: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .riasec-result {
+        padding: 20px 16px;
+        margin: 12px;
+        border-radius: 12px;
+    }
+    
+    .riasec-result h1 {
+        font-size: 20px;
+        text-align: left;
+    }
+    
+    .riasec-result h3 {
+        font-size: 16px;
+    }
+    
+    .riasec-result p,
+    .riasec-result li {
+        font-size: 14px;
+    }
+}
+
+/* No animation version */
+.riasec-result * {
+    transition: none !important;
+}
+
+/* Print Styles */
+@media print {
+    .riasec-result {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        padding: 20px;
+    }
+    
+    .riasec-result h1 {
+        color: #000;
+        border-bottom: 1px solid #000;
+    }
+    
+    .riasec-result p,
+    .riasec-result li {
+        background: transparent;
+        border: none;
+        padding: 4px 0;
+    }
+    
+    .riasec-result li:before {
+        background: #000;
+    }
+}

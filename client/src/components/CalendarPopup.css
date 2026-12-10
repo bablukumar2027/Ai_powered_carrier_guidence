@@ -1,0 +1,189 @@
+/* ---------- FIX: REMOVE FULL OVERLAY, ACT LIKE DROPDOWN ---------- */
+.calendar-overlay {
+  position: fixed;
+  top: var(--header-height);   /* Header ke just niche */
+  right: 20px;                 /* Right side (calendar icon position) */
+  
+  width: auto;
+  height: auto;
+
+  background: transparent;     /* No dim background */
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+
+  padding-top: 8px;            /* SMALL GAP BELOW ICON */
+
+  z-index: 1500;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* ---------- SMALLER COMPACT CALENDAR BOX ---------- */
+.calendar-box {
+  width: 350px;                /* Compact */
+  background: #ffffff;
+  border-radius: 12px;
+
+  padding: 14px 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.18);
+
+  color: #222;
+  max-height: 440px;           /* Fixed height */
+  overflow-y: auto;            /* Scroll inside */
+
+  animation: scaleIn 0.18s ease-out;
+}
+
+/* Dropdown animation */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+/* ---------- DARK MODE ---------- */
+.calendar-overlay.dark .calendar-box {
+  background: #121417;
+  color: #e6eef8;
+}
+
+/* ---------- CALENDAR TOP NAVIGATION ---------- */
+.calendar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.left-controls button,
+.right-controls button {
+  background:#f1f5f9;
+  border: none;
+  padding: 5px 8px;
+  border-radius: 6px;
+  cursor:pointer;
+  font-size: 12px;
+}
+
+.month-title {
+  font-weight:700;
+  font-size:14px;
+}
+
+/* ---------- WEEK HEADER ---------- */
+.week-row {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap:4px;
+  margin-bottom:4px;
+}
+
+.weekday {
+  background:#1976d2;
+  color:white;
+  padding:5px 0;
+  border-radius:4px;
+  text-align:center;
+  font-size:12px;
+  font-weight:600;
+}
+
+/* ---------- CALENDAR GRID ---------- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap:4px;
+}
+
+.empty-box { height: 50px; }
+
+/* Day cell */
+.date-box {
+  background:#f3f6f9;
+  border-radius:9px;
+  padding:5px;
+  min-height:10px;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  gap:3px;
+
+  font-size:12px;
+}
+
+.date-top span {
+  font-weight:600;
+  font-size:13px;
+}
+
+.small {
+  padding:2px 4px;
+  font-size:11px;
+  border-radius:4px;
+  background:rgba(0,0,0,0.05);
+  border:none;
+  cursor:pointer;
+}
+
+/* ---------- EVENTS ---------- */
+.event-list {
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+}
+
+.event-pill {
+  background:#fff;
+  padding:3px 4px;
+  font-size:11px;
+  border-radius:4px;
+  box-shadow:0 1px 0 rgba(0,0,0,0.08);
+}
+
+.event-pill.imp {
+  border-left: 3px solid #ffb020;
+}
+
+/* ---------- SPECIAL DAYS ---------- */
+.today {
+  background:#1976d2 !important;
+  color:#fff !important;
+}
+
+.holiday-red { background:#ff5858 !important; color:white !important; }
+.holiday-green { background:#29c76f !important; color:white !important; }
+
+/* ---------- HOLIDAYS LIST ---------- */
+.holiday-list {
+  margin-top:10px;
+  padding-top:8px;
+  border-top:1px dashed rgba(0,0,0,0.1);
+}
+
+.holiday-item {
+  display:flex;
+  gap:6px;
+  font-size:12px;
+}
+
+/* ---------- SMALL DOT ---------- */
+.holiday-dot {
+  width:10px;
+  height:10px;
+  border-radius:50%;
+}
+
+.holiday-dot.red { background:#ff4d4d; }
+.holiday-dot.green { background:#29c76f; }
+
+/* ---------- MOBILE FIX ---------- */
+@media (max-width: 600px) {
+  .calendar-overlay {
+    right: 10px;
+  }
+
+  .calendar-box {
+    width: 310px;
+    max-height: 380px;
+  }
+}

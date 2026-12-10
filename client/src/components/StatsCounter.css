@@ -1,0 +1,111 @@
+/* ========================= WRAPPER ========================= */
+.stats-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 60px auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);   /* DESKTOP = 4 CARDS */
+  gap: 25px;
+
+  padding: 0 28px;  /* ALWAYS SIDE MARGIN */
+  box-sizing: border-box;
+}
+
+/* ========================= CARD ========================= */
+.stat-box {
+  width: 100%;
+  height: 120px;
+
+  background: #ffffff;
+  border-radius: 1px;
+
+  box-shadow:
+    rgba(245, 243, 243, 0.25) 0px 2px 4px,
+    rgba(204, 129, 129, 0.2) 0px 7px 14px -3px,
+    rgba(116, 72, 72, 0.15) 0px -3px 0px inset;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: default;
+  transition: none !important; /* NO ANIMATION */
+}
+
+/* Disable hover */
+.stat-box:hover {
+  transform: none !important;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 2px 4px,
+    rgba(0, 0, 0, 0.20) 0px 7px 14px -3px,
+    rgba(0, 0, 0, 0.15) 0px -3px 0px inset;
+}
+
+/* ========================= NUMBER COLORS ========================= */
+.stat-box:nth-child(1) .stat-number { color: #e63946; }
+.stat-box:nth-child(2) .stat-number { color: #1d3557; }
+.stat-box:nth-child(3) .stat-number { color: #457b9d; }
+.stat-box:nth-child(4) .stat-number { color: #2a9d8f; }
+
+/* ========================= TEXT ========================= */
+.stat-number {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom:1px;
+}
+
+.stat-label {
+  font-size: 17px;
+  font-weight: 700;
+  color: #555;
+  text-align: center;
+  margin-top: 3px;
+}
+
+/* ========================= RESPONSIVE ========================= */
+
+/* TABLET → ALWAYS 2 CARDS */
+@media (max-width: 1024px) {
+  .stats-wrapper {
+    grid-template-columns: repeat(2, 1fr); /* SWITCH TO 2 CARDS */
+    max-width: 700px;
+    gap: 20px;
+    padding: 0 22px;
+  }
+}
+
+/* MOBILE → STILL 2 CARDS */
+@media (max-width: 600px) {
+  .stats-wrapper {
+    grid-template-columns: repeat(2, 1fr); /* NEVER 1 CARD */
+    max-width: 500px;
+    gap: 18px;
+    padding: 0 18px;
+  }
+
+  .stat-box {
+    height: 120px;
+  }
+
+  .stat-number {
+    font-size: 26px;
+  }
+
+  .stat-label {
+    font-size: 15px;
+  }
+}
+
+/* VERY SMALL MOBILE ALSO 2 CARDS ALWAYS */
+@media (max-width: 400px) {
+  .stats-wrapper {
+    padding: 0 14px;
+    gap: 14px;
+  }
+
+  .stat-box {
+    height: 110px;
+  }
+}

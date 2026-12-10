@@ -1,0 +1,353 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.counsellorManagementContainer {
+    font-family: 'Arial', sans-serif;
+    background: #808080;
+    min-height: 100vh;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100vw;
+}
+
+.counsellorManagementCard {
+    background: #f5f5f5;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.backBtn {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: none;
+    border: none;
+    color: #ff8c00;
+    font-size: 0.9rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.backBtn:hover {
+    background-color: rgba(255, 140, 0, 0.1);
+}
+
+.pageTitle {
+    text-align: center;
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+
+.pageSubtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+.loading {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    padding: 2rem;
+}
+
+.errorMessage {
+    background-color: rgba(231, 76, 60, 0.1);
+    border: 1px solid rgba(231, 76, 60, 0.2);
+    color: #e74c3c;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.successMessage {
+    background-color: rgba(39, 174, 96, 0.1);
+    border: 1px solid rgba(39, 174, 96, 0.2);
+    color: #27ae60;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.counsellorsList {
+    margin-bottom: 2rem;
+}
+
+.noCounsellors {
+    text-align: center;
+    padding: 3rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 2px dashed #dee2e6;
+}
+
+.noCounsellors p {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.addFirstBtn {
+    background: linear-gradient(135deg, #ffeb3b 0%, #ff8c00 100%);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.addFirstBtn:hover {
+    transform: translateY(-2px);
+}
+
+.counsellorCard {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.counsellorCard:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.counsellorInfo {
+    flex: 1;
+}
+
+.counsellorHeader {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.counsellorHeader h3 {
+    color: #333;
+    font-size: 1.3rem;
+    margin: 0;
+}
+
+.counsellorBadge {
+    background: linear-gradient(135deg, #ffeb3b 0%, #ff8c00 100%);
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.counsellorDetails p {
+    color: #666;
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.icon {
+    font-size: 1rem;
+}
+
+.counsellorActions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.editBtn, .deleteBtn {
+    padding: 0.6rem 1rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: transform 0.2s;
+    white-space: nowrap;
+}
+
+.editBtn {
+    background: #ff8c00;
+    color: white;
+}
+
+.editBtn:hover {
+    background: #ff6600;
+    transform: translateY(-1px);
+}
+
+.deleteBtn {
+    background: #dc3545;
+    color: white;
+}
+
+.deleteBtn:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+.addMoreSection {
+    text-align: center;
+    margin-top: 2rem;
+}
+
+.addMoreBtn {
+    background: linear-gradient(135deg, #ffeb3b 0%, #ff8c00 100%);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.addMoreBtn:hover {
+    transform: translateY(-2px);
+}
+
+/* Edit Modal */
+.editModal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.editModalContent {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.editModalContent h3 {
+    color: #333;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.editForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.formGroup {
+    margin-bottom: 1rem;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+}
+
+.formGroup input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.formGroup input:focus {
+    outline: none;
+    border-color: #ff8c00;
+}
+
+.formActions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.updateBtn, .cancelBtn {
+    flex: 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+
+.updateBtn {
+    background: linear-gradient(135deg, #ffeb3b 0%, #ff8c00 100%);
+    color: white;
+}
+
+.updateBtn:hover {
+    transform: translateY(-1px);
+}
+
+.cancelBtn {
+    background: #6c757d;
+    color: white;
+}
+
+.cancelBtn:hover {
+    background: #5a6268;
+    transform: translateY(-1px);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .counsellorManagementContainer {
+        padding: 1rem;
+    }
+    
+    .counsellorManagementCard {
+        padding: 1.5rem;
+    }
+    
+    .counsellorCard {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+    }
+    
+    .counsellorActions {
+        flex-direction: row;
+        justify-content: center;
+    }
+    
+    .formActions {
+        flex-direction: column;
+    }
+}

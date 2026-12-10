@@ -1,0 +1,385 @@
+:root {
+  --blue-top: #1C4891;
+  --blue-bottom: #BDE1F3;
+  --white: #ffffff;
+  --header-height: 70px;  /* NAVBAR SMALLER */
+  --transition: 250ms ease;
+}
+
+/* ========================= HEADER ========================= */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+
+  height: var(--header-height);
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 1.2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ========================= LOGO ========================= */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.logo-icon-wrapper {
+  width: 42px;
+  height: 42px;
+}
+
+.logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logo-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: linear-gradient(to bottom, var(--blue-top), var(--blue-bottom));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ========================= MENU ICON BUTTON ========================= */
+.menu-icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 6px;
+  transition: 200ms;
+}
+
+.menu-icon-btn:hover {
+  background: rgba(0,0,0,0.08);
+}
+
+/* ========================= 3-LINE FLAG COLORS ========================= */
+.india-flag-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.flag-line {
+  width: 35px;
+  height: 3px;
+  border-radius: 2px;
+
+  /* remove any extra spacing or border issues */
+  box-sizing: border-box;
+}
+
+/* Colors — NO BORDER on white */
+.saffron { background: #FF9933; }
+.white   { background: #FFFFFF; }
+.green   { background: #138808; }
+
+
+/* ========================= FLAG IMAGE — FIXED SIZE ========================= */
+.flag-menu-img {
+  width: 42px;
+  height: auto;
+  display: block;
+}
+
+/* ========================= SIDEBAR BACKDROP (CLOSE ON CLICK) ========================= */
+.sidebar-backdrop {
+  position: fixed;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  background: rgba(0,0,0,0.4);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+
+  z-index: 998;
+}
+
+.sidebar-backdrop.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ========================= SIDEBAR (VERTICAL) ========================= */
+.sidebar {
+  position: fixed;
+  top: var(--header-height);
+  right: 0;
+  bottom: 0;
+
+  width: 260px;
+  background: #ffffff;
+
+  display: flex;
+  flex-direction: column;   /* ⭐ ALWAYS VERTICAL */
+  gap: 0.8rem;
+
+  padding: 1.5rem 1.2rem;
+
+  border-left: 1px solid rgba(0,0,0,0.1);
+  box-shadow: -5px 0 20px rgba(0,0,0,0.15);
+
+  transform: translateX(100%);
+  opacity: 0;
+  pointer-events: none;
+
+  transition: 0.35s;
+  z-index: 999;
+}
+
+.sidebar.open {
+  transform: translateX(0%);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ========================= SIDEBAR ITEMS ========================= */
+.sidebar-item {
+  padding: 0.8rem;
+  background: #F2F6FF;
+  border: 1px solid rgba(28, 72, 145, 0.12);
+  border-radius: 10px;
+
+  color: #1C4891;
+  font-size: 0.95rem;
+  font-weight: 600;
+
+  text-align: left;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.sidebar-item:hover {
+  background: #E3EDFF;
+  transform: translateX(5px);
+}
+
+/* ========================= GET STARTED BUTTON ========================= */
+.sidebar-get-started {
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+
+  border-radius: 10px;
+  background: linear-gradient(to right, var(--blue-top), var(--blue-bottom));
+
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+.sidebar-get-started:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Transparent header on top */
+.header.transparent {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* White header after scroll */
+.header.white-bg {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+/* ========================= FLAG PROGRESS BAR ========================= */
+.flag-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  height: 3px;
+
+  background: linear-gradient(to right,
+    #FF9933 0%,     /* saffron */
+    #FFFFFF 50%,    /* white */
+    #138808 100%    /* green */
+  );
+
+  z-index: 2000;
+  transition: width 0.25s ease-out;
+}
+
+/* ========================= CALENDAR ICON BUTTON ========================= */
+.calendar-icon-btn {
+  background: transparent;
+  border: none;
+  margin-right: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.calendar-icon-btn:hover {
+  background: rgba(10, 13, 7, 0.08);
+}
+
+.calendar-icon-btn:hover svg {
+  color: #1976d2;
+  transition: 0.2s;
+}
+
+/* ========================= RESPONSIVE DESIGN ========================= */
+@media (max-width: 768px) {
+  :root {
+    --header-height: 60px;  /* EVEN SMALLER ON MOBILE */
+  }
+  
+  .header-container {
+    padding: 0 1rem;
+  }
+  
+  .logo-icon-wrapper {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .logo-title {
+    font-size: 1rem;
+  }
+  
+  .sidebar {
+    width: 240px;
+    padding: 1.2rem 1rem;
+  }
+  
+  .sidebar-item {
+    padding: 0.7rem;
+    font-size: 0.9rem;
+  }
+  
+  .sidebar-get-started {
+    padding: 0.7rem;
+    font-size: 0.95rem;
+  }
+  
+  .flag-line {
+    width: 31px;
+    height: 2.6px;
+  }
+  
+  .flag-menu-img {
+    width: 36px;
+  }
+  
+ /* ========================= CALENDAR ICON BUTTON ========================= */
+.calendar-icon-btn {
+  background: transparent;
+  border: none;
+  margin-right: 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 6px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.calendar-icon-btn:hover {
+  background: rgba(25, 118, 210, 0.08);
+}
+
+.calendar-icon-btn:hover svg {
+  color: #1976d2;
+  transition: 0.2s;
+}
+
+}
+
+@media (max-width: 480px) {
+  .header-container {
+    padding: 0 0.8rem;
+  }
+  
+  .logo {
+    gap: 0.4rem;
+  }
+  
+  .logo-icon-wrapper {
+    width: 32px;
+    height: 32px;
+  }
+  
+  .logo-title {
+    font-size: 0.9rem;
+  }
+  
+  .sidebar {
+    width: 220px;
+  }
+}
+
+/* ========================= SMOOTH SCROLL BEHAVIOR ========================= */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========================= ACCESSIBILITY ========================= */
+@media (prefers-reduced-motion: reduce) {
+  .header,
+  .sidebar,
+  .sidebar-item,
+  .sidebar-get-started,
+  .flag-progress {
+    transition: none;
+  }
+  
+  .sidebar-item:hover {
+    transform: none;
+  }
+  
+  .sidebar-get-started:hover {
+    transform: none;
+  }
+}
+
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+

@@ -1,0 +1,81 @@
+/* NGOProfile.css */
+
+.ngo-profile-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.ngo-profile-container h2 {
+  text-align: center;
+  color: #059669;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.profile-section {
+  background: white;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.profile-section h3 {
+  color: #1e293b;
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #10b981;
+  font-weight: 600;
+}
+
+.profile-section p {
+  margin: 0.75rem 0;
+  color: #374151;
+  line-height: 1.5;
+}
+
+.profile-section strong {
+  color: #1e293b;
+  font-weight: 600;
+  min-width: 160px;
+  display: inline-block;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .ngo-profile-container {
+    margin: 1rem auto;
+    padding: 0 0.75rem;
+  }
+  
+  .ngo-profile-container h2 {
+    font-size: 1.75rem;
+  }
+  
+  .profile-section {
+    padding: 1rem;
+  }
+  
+  .profile-section h3 {
+    font-size: 1.125rem;
+  }
+  
+  .profile-section strong {
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ngo-profile-container h2 {
+    font-size: 1.5rem;
+  }
+  
+  .profile-section p {
+    font-size: 0.9rem;
+  }
+}

@@ -1,0 +1,327 @@
+/* ============================================================
+   GLOBAL BASE STYLES
+============================================================ */
+
+:root {
+  --primary: #0a84ff;
+  --primary-dark: #006bd6;
+
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+  --gray-400: #9ca3af;
+  --gray-600: #4b5563;
+  --gray-800: #1f2937;
+
+  --radius: 10px;
+  --shadow: 0px 2px 8px rgba(0,0,0,0.08);
+  --transition: 0.25s ease;
+}
+
+* {
+  margin-top: 80px;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: var(--gray-50);
+}
+
+/* ============================================================
+   PAGE CONTAINER
+============================================================ */
+
+.student-announcements-container {
+  max-width: 1150px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+   margin-top: 80px;
+}
+
+/* ============================================================
+   HERO SECTION
+============================================================ */
+
+.announcements-hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.announcements-hero h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gray-800);
+}
+
+.announcements-hero p {
+  color: var(--gray-600);
+  font-size: 1rem;
+  margin-top: .4rem;
+}
+
+/* ============================================================
+   FILTERS SECTION
+============================================================ */
+
+.filters-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: white;
+  padding: .6rem .8rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-200);
+  width: 100%;
+  max-width: 360px;
+}
+
+.search-icon {
+  margin-right: .6rem;
+  font-size: 1.2rem;
+}
+
+.search-input {
+  border: none;
+  width: 100%;
+  outline: none;
+  font-size: 1rem;
+}
+
+/* Category Filter */
+.category-filter {
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+}
+
+.category-filter label {
+  font-size: .9rem;
+  color: var(--gray-700);
+}
+
+.category-select {
+  padding: .6rem .8rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-200);
+  font-size: 1rem;
+}
+
+/* ============================================================
+   RESULTS INFO
+============================================================ */
+
+.results-info {
+  margin-bottom: 1rem;
+}
+
+.results-count {
+  font-size: .95rem;
+  color: var(--gray-700);
+}
+
+/* ============================================================
+   LOADING STATE
+============================================================ */
+
+.loading-state {
+  text-align: center;
+  padding: 2rem;
+  color: var(--gray-600);
+}
+
+.loading-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--gray-200);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  margin: auto;
+  margin-bottom: .6rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   EMPTY STATE
+============================================================ */
+
+.empty-state {
+  text-align: center;
+  padding: 2rem;
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.empty-icon {
+  font-size: 2.5rem;
+  margin-bottom: .7rem;
+}
+
+/* ============================================================
+   ANNOUNCEMENTS GRID
+============================================================ */
+
+.announcements-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* ============================================================
+   ANNOUNCEMENT CARD
+============================================================ */
+
+.announcement-card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+}
+
+.announcement-card:hover {
+  transform: translateY(-3px);
+}
+
+/* Card Header */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: .8rem;
+}
+
+.category-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  color: white;
+  padding: .3rem .7rem;
+  border-radius: var(--radius);
+  font-size: .8rem;
+  font-weight: 600;
+}
+
+.date-range {
+  font-size: .85rem;
+  color: var(--gray-600);
+}
+
+/* Title + Description */
+.announcement-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--gray-800);
+  margin-bottom: .4rem;
+}
+
+.announcement-description {
+  color: var(--gray-600);
+  font-size: .95rem;
+  margin-bottom: .8rem;
+  line-height: 1.4;
+}
+
+/* ============================================================
+   DETAILS SECTION
+============================================================ */
+
+.announcement-details {
+  border-top: 1px solid var(--gray-200);
+  padding-top: .8rem;
+  margin-top: .5rem;
+}
+
+.detail-row {
+  margin-bottom: .45rem;
+}
+
+.detail-item {
+  display: flex;
+  gap: .4rem;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--gray-800);
+  font-size: .9rem;
+}
+
+.detail-value {
+  color: var(--gray-600);
+  font-size: .9rem;
+}
+
+/* ============================================================
+   CARD FOOTER BUTTONS
+============================================================ */
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: 1rem;
+}
+
+.apply-btn,
+.share-btn {
+  flex: 1;
+  padding: .6rem;
+  border-radius: var(--radius);
+  border: 1px solid var(--gray-300);
+  background: white;
+  cursor: pointer;
+  font-size: .95rem;
+  transition: var(--transition);
+}
+
+.apply-btn:hover,
+.share-btn:hover {
+  background: var(--gray-100);
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+============================================================ */
+
+@media (max-width: 768px) {
+  .filters-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .category-filter {
+    width: 100%;
+  }
+
+  .category-select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .announcement-card {
+    padding: 1rem;
+  }
+
+  .announcement-title {
+    font-size: 1.1rem;
+  }
+}

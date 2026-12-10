@@ -1,0 +1,133 @@
+/* Import Modern Institute Theme */
+@import './styles/institute-theme.css';
+
+/* App Container */
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--gray-50) 0%, var(--secondary-yellow-light) 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* App Logo - Modern Institute Styling */
+.App-logo {
+  height: 60px;
+  width: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 2px 4px rgba(59, 130, 246, 0.2));
+  transition: all var(--transition-normal);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: logo-float 3s ease-in-out infinite;
+  }
+}
+
+/* Modern App Header */
+.App-header {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xl);
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+.App-header::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.App-header::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  left: -10%;
+  width: 300px;
+  height: 300px;
+  background: rgba(251, 191, 36, 0.1);
+  border-radius: 50%;
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+/* Modern App Links */
+.App-link {
+  color: var(--secondary-yellow-accent);
+  text-decoration: none;
+  font-weight: 500;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  transition: all var(--transition-normal);
+  position: relative;
+  z-index: 1;
+}
+
+.App-link:hover {
+  color: var(--white);
+  background: rgba(251, 191, 36, 0.2);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Modern Animations */
+@keyframes logo-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  33% {
+    transform: translateY(-20px) translateX(10px);
+  }
+  66% {
+    transform: translateY(10px) translateX(-10px);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .App-logo {
+    height: 40px;
+  }
+  
+  .App-header {
+    font-size: var(--font-size-lg);
+    padding: var(--spacing-lg);
+  }
+  
+  .App-header::before,
+  .App-header::after {
+    width: 200px;
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .App-logo {
+    height: 32px;
+  }
+  
+  .App-header {
+    font-size: var(--font-size-base);
+    padding: var(--spacing-md);
+  }
+}

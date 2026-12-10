@@ -1,0 +1,250 @@
+/* RiasecStart.css - Professional Light Theme */
+
+/* Reset and Base Styles */
+.riasec-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 32px 24px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* Intro Card */
+.intro-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    border: 1px solid #eaeaea;
+}
+
+.intro-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2d3436;
+    margin-bottom: 16px;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.intro-subtitle {
+    font-size: 18px;
+    color: #636e72;
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Info Box */
+.info-box {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    border-left: 4px solid #4dabf7;
+}
+
+.info-box h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2d3436;
+    margin-bottom: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.info-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-box li {
+    padding: 8px 0;
+    color: #495057;
+    font-size: 16px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.info-box li:before {
+    content: "•";
+    color: #4dabf7;
+    font-size: 20px;
+    position: absolute;
+    left: 0;
+    top: 6px;
+}
+
+/* Rules Box */
+.rules-box {
+    background: #fff9db;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+    border-left: 4px solid #ffd43b;
+}
+
+.rules-box h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2d3436;
+    margin-bottom: 16px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.rules-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.rules-box li {
+    padding: 8px 0;
+    color: #495057;
+    font-size: 16px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.rules-box li:before {
+    content: "✓";
+    color: #40c057;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    top: 6px;
+}
+
+/* Form Controls */
+.select-label {
+    display: block;
+    font-size: 16px;
+    font-weight: 500;
+    color: #2d3436;
+    margin-bottom: 12px;
+}
+
+.select-dropdown {
+    width: 100%;
+    padding: 14px 16px;
+    font-size: 16px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #495057;
+    margin-bottom: 32px;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23495057' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+    background-size: 16px;
+    padding-right: 48px;
+}
+
+.select-dropdown:focus {
+    outline: none;
+    border-color: #4dabf7;
+    box-shadow: 0 0 0 3px rgba(77, 171, 247, 0.1);
+}
+
+/* Start Button */
+.start-btn {
+    width: 100%;
+    padding: 18px 24px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #4dabf7 0%, #339af0 100%);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.start-btn:active {
+    transform: scale(0.99);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .riasec-container {
+        padding: 24px 16px;
+    }
+    
+    .intro-card {
+        padding: 32px 24px;
+    }
+    
+    .intro-title {
+        font-size: 28px;
+    }
+    
+    .intro-subtitle {
+        font-size: 16px;
+    }
+    
+    .info-box, .rules-box {
+        padding: 20px;
+    }
+    
+    .info-box h3, .rules-box h3 {
+        font-size: 18px;
+    }
+    
+    .info-box li, .rules-box li {
+        font-size: 15px;
+    }
+    
+    .start-btn {
+        padding: 16px 20px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .intro-card {
+        padding: 24px 20px;
+    }
+    
+    .intro-title {
+        font-size: 24px;
+    }
+    
+    .info-box, .rules-box {
+        padding: 16px;
+    }
+}
+
+/* Accessibility Improvements */
+.select-dropdown:focus-visible {
+    outline: 2px solid #4dabf7;
+    outline-offset: 2px;
+}
+
+.start-btn:focus-visible {
+    outline: 2px solid #4dabf7;
+    outline-offset: 2px;
+}
+
+/* Print Styles */
+@media print {
+    .riasec-container {
+        padding: 0;
+    }
+    
+    .intro-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+    
+    .start-btn {
+        display: none;
+    }
+}

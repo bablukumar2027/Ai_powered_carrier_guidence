@@ -1,0 +1,308 @@
+.stress_section {
+  width: 100%;
+  padding: 70px 20px;
+  background: #feffff;
+}
+
+.stress_container {
+  max-width: 1180px;
+  margin: auto;
+  text-align: center;
+}
+
+.stress_title {
+  font-size: clamp(1.5rem, 3.6vw, 1.625rem);
+  font-weight: 700;
+  line-height: 2rem;
+  color: #222222;
+  line-height: 1.3;
+}
+
+.stress_subtitle {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  color: #475569;
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* GRID */
+.stress_grid {
+  margin-top: 45px;
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+/* CARD */
+.stress_card {
+  background: white;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+  transition: 0.3s ease;
+}
+
+.stress_card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ICON */
+.stress_icon {
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+}
+
+/* Card Title */
+.stress_card_title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #1c4891;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.stress_card_desc {
+  font-size: 1rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.stress_title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.stress_title::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  bottom: 0;
+  width: 100px;
+  height: 5px;
+  background: #4a22fc;
+  border-radius: 4px;
+}
+
+/* Stress.css */
+.stress_section {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.stress_container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stress_title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.stress_subtitle {
+  text-align: center;
+  color: #4a5568;
+  font-size: 1.1rem;
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* SINGLE ROW LAYOUT */
+.stress_row {
+  display: flex;
+  gap: 3rem;
+  align-items: stretch;
+  justify-content: center;
+}
+
+/* IMAGE STYLES */
+.stress_image {
+  flex: 1;
+  max-width: 500px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: transform 0.3s ease;
+ 
+}
+
+.stress_image:hover {
+  transform: translateY(-5px);
+}
+
+.stress_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 500px;
+  transition: transform 0.5s ease;
+}
+
+.stress_image:hover .stress_img {
+  transform: scale(1.03);
+}
+
+.stress_image_caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.stress_image_caption h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.stress_image_caption p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* CARDS STYLES */
+.stress_cards {
+  flex: 1;
+  max-width: 600px;
+}
+
+.stress_cards_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  height: 100%;
+}
+
+.stress_card {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.stress_card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+}
+
+.stress_icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.stress_card_title {
+  font-size: 1.3rem;
+  color: #2d3748;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.stress_card_desc {
+  color: #4a5568;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.stress_card_icon_img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  border-radius: 50%;
+  padding: 0;
+}
+
+.stress_icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.stress_card_icon_img:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .stress_row {
+    gap: 2rem;
+  }
+  
+  .stress_cards_grid {
+    gap: 1rem;
+  }
+  
+  .stress_card {
+    padding: 1.5rem;
+    min-height: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .stress_row {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .stress_image,
+  .stress_cards {
+    max-width: 100%;
+    width: 100%;
+  }
+  
+  .stress_img {
+    min-height: 400px;
+  }
+  
+  .stress_title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stress_section {
+    padding: 2rem 1rem;
+  }
+  
+  .stress_cards_grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stress_img {
+    min-height: 300px;
+  }
+  
+  .stress_card {
+    padding: 1.5rem;
+    min-height: auto;
+  }
+  
+  .stress_title {
+    font-size: 1.8rem;
+  }
+}

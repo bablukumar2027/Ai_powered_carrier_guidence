@@ -1,0 +1,133 @@
+/* --- Layout Wrapper --- */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;              /* left/right drag बंद */
+  overflow-y: auto;                /* नीचे scroll allowed */
+  overscroll-behavior-y: contain;  /* ← ऊपर की तरफ drag/bounce बंद */
+}
+
+.layout-wrapper {
+  display: flex;
+  min-height: 100vh;   /* page stretch karega */
+  overflow: visible;    /* scroll block nahi hoga */
+}
+
+
+/* --- GLOBAL TOGGLE BUTTON --- */
+.global-sidebar-btn {
+  position: fixed;
+  top: 19px;
+  left: 14px;
+  z-index: 9999;
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.global-sidebar-btn:hover {
+  background: #f0f0f0;
+}
+
+/* --- SIDEBAR --- */
+.global-sidebar {
+  width: 250px;
+  background: #ffffff;
+  height: 100vh;            /* Full height */
+  border-right: 1px solid #e5e5e5;
+  padding: 20px;
+ 
+  
+  position: fixed;
+  top: 84px;
+  left: 0;
+  z-index: 9000;
+
+  overflow-y: auto;         /* <<< SCROLL ENABLED */
+  overflow-x: hidden;
+
+  transition: transform 0.35s ease-in-out;
+}
+
+/* SCROLLBAR STYLE */
+.global-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.global-sidebar::-webkit-scrollbar-thumb {
+  background: #cfcfcf;
+  border-radius: 4px;
+}
+
+.global-sidebar::-webkit-scrollbar-thumb:hover {
+  background: #b4b4b4;
+}
+
+/* sidebar closed */
+.global-sidebar.closed {
+  transform: translateX(-260px);
+}
+
+.sidebar-heading {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  margin-top: -10px;
+}
+
+/* --- Sidebar Links --- */
+.sidebar-links {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 80px;
+}
+
+.sidebar-item {
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  transition: 0.25s;
+}
+
+.sidebar-item:hover {
+  background: #f3f3f3;
+}
+
+/* --- Main Page Content --- */
+.page-content {
+  flex: 1;
+  margin-left: 250px;
+  padding: 25px;
+  margin-top: 84px;
+  min-height: 100vh;    /* content naturally expand kare */
+  overflow: visible;     /* page scroll kare */
+  transition: margin-left 0.3s ease-in-out;
+}
+
+
+/* When sidebar closed */
+.global-sidebar.closed ~ .page-content {
+  margin-left: 0 !important;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 768px) {
+  .page-content {
+    margin-left: 0 !important;
+    padding-top: 60px;
+  }
+
+  .global-sidebar {
+    width: 230px;
+  }
+
+  .global-sidebar-btn {
+    top: 12px;
+    left: 12px;
+  }
+}

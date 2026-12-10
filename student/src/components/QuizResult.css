@@ -1,0 +1,232 @@
+/* QuizResult.css - Simple Beautiful Light Theme */
+
+.quiz-result-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+    border: 1px solid #f0f0f0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.quiz-result-title {
+    font-size: 32px;
+    font-weight: 600;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #f8f9fa;
+}
+
+/* Main Score Box */
+.quiz-score-box {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.quiz-score-box h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.quiz-correct {
+    color: #2ecc71;
+    font-weight: 600 !important;
+}
+
+.quiz-wrong {
+    color: #e74c3c;
+    font-weight: 600 !important;
+}
+
+.quiz-percentage {
+    font-size: 24px !important;
+    margin-top: 20px !important;
+    color: #f8f9fa;
+}
+
+.quiz-percentage strong {
+    color: #f1c40f;
+}
+
+/* Subject Section */
+.quiz-subject-section {
+    margin-bottom: 30px;
+}
+
+.quiz-subject-section h3 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-left: 4px solid #3498db;
+}
+
+.quiz-subject-card {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 4px solid #3498db;
+    color: #34495e;
+}
+
+.quiz-subject-card strong {
+    color: #2c3e50;
+}
+
+/* Chart Sections */
+.quiz-chart-section,
+.quiz-pie-chart {
+    background: #f8f9fa;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.quiz-chart-section h3,
+.quiz-pie-chart h3 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Pie Chart Container */
+.quiz-pie-chart {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* Difficulty Section */
+.quiz-difficulty-section {
+    margin-bottom: 30px;
+}
+
+.quiz-difficulty-section h3 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-left: 4px solid #9b59b6;
+}
+
+.quiz-difficulty-card {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border-left: 4px solid #9b59b6;
+    color: #34495e;
+}
+
+.quiz-difficulty-card strong {
+    color: #2c3e50;
+}
+
+/* Restart Button */
+.quiz-restart-btn {
+    width: 100%;
+    padding: 18px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .quiz-result-container {
+        margin: 20px;
+        padding: 30px 25px;
+        border-radius: 15px;
+    }
+    
+    .quiz-result-title {
+        font-size: 26px;
+        margin-bottom: 25px;
+    }
+    
+    .quiz-score-box {
+        padding: 25px 20px;
+    }
+    
+    .quiz-score-box h3 {
+        font-size: 16px;
+    }
+    
+    .quiz-percentage {
+        font-size: 22px !important;
+    }
+    
+    .quiz-chart-section,
+    .quiz-pie-chart {
+        padding: 20px;
+    }
+    
+    .quiz-subject-section h3,
+    .quiz-difficulty-section h3,
+    .quiz-chart-section h3,
+    .quiz-pie-chart h3 {
+        font-size: 18px;
+    }
+    
+    .quiz-subject-card,
+    .quiz-difficulty-card {
+        padding: 12px 16px;
+        font-size: 15px;
+    }
+    
+    .quiz-restart-btn {
+        padding: 16px;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .quiz-result-container {
+        margin: 15px;
+        padding: 25px 20px;
+    }
+    
+    .quiz-result-title {
+        font-size: 22px;
+    }
+    
+    .quiz-score-box {
+        padding: 20px 15px;
+    }
+    
+    .quiz-percentage {
+        font-size: 20px !important;
+    }
+    
+    .quiz-chart-section,
+    .quiz-pie-chart {
+        padding: 15px;
+    }
+    
+    .quiz-restart-btn {
+        padding: 14px;
+        font-size: 16px;
+    }
+}
+
+/* Chart Responsive Fix */
+.quiz-chart-section canvas,
+.quiz-pie-chart canvas {
+    max-height: 300px !important;
+    width: 100% !important;
+}

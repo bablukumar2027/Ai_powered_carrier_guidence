@@ -1,0 +1,221 @@
+/* ======================================================
+   CLEAN & PROFESSIONAL HEADER CONTAINER
+====================================================== */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 75px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1350px;
+  margin: 0 auto;
+  margin-left: 50px;
+  padding: 0 28px;
+
+  /* PERFECT CENTER & SPACING */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  height: 84px;
+  box-sizing: border-box;
+}
+
+
+
+/* ======================================================
+   LOGO SECTION (Left)
+====================================================== */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  /* better UX */
+}
+
+.logo-img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  transition: 0.2s ease;
+}
+
+.logo-img:hover {
+  transform: scale(1.06);
+  /* subtle clean hover */
+}
+
+.logo-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1f1f1f;
+  letter-spacing: 0.3px;
+  margin-top: 2px;
+  margin-left: 8px;
+}
+
+
+
+/* ======================================================
+   PROFILE SECTION (Right)
+ ====================================================== */
+
+.profile-section {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.profile-avatar-wrapper {
+  position: relative;
+}
+
+.profile-avatar-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.profile-avatar:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+
+
+/* ======================================================
+   DROPDOWN MENU (Profile menu)
+ ====================================================== */
+.profile-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  min-width: 180px;
+
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 8px 0;
+  border: 1px solid #e5e7eb;
+
+  /* SOFT MODERN SHADOW */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+  animation: fadeDrop 0.22s ease;
+  z-index: 1001;
+}
+
+@keyframes fadeDrop {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+/* ======================================================
+   PROFILE MENU ITEMS
+ ====================================================== */
+.profile-menu-item {
+  width: 100%;
+  padding: 12px 16px;
+
+  background: none;
+  border: none;
+  text-align: left;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profile-menu-item:hover {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.profile-menu-item.logout {
+  color: #dc2626;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 4px;
+}
+
+.profile-menu-item.logout:hover {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+
+
+/* ======================================================
+   MOBILE RESPONSIVE STYLING
+====================================================== */
+@media (max-width: 768px) {
+
+  .header-container {
+    padding: 0 16px;
+    margin-right: 70px;
+  }
+
+  .logo-title {
+    font-size: 18px;
+  }
+
+  .logo-img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .profile-avatar {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+
+  .profile-dropdown {
+    right: 0;
+    min-width: 160px;
+  }
+}

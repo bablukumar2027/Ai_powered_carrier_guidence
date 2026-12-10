@@ -1,0 +1,418 @@
+/* 🌍 Problem Section */
+.problem-section {
+  background: linear-gradient(135deg, #f8fafc, #f0f9ff);
+  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4vw, 2rem);
+  position: relative;
+  overflow: hidden;
+}
+
+.problem-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #dbeafe, transparent);
+}
+.problem-section {
+  padding: 4rem 2rem;
+  background-color: #f8f9fa;
+}
+
+.problem-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.problem-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.problem-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin-bottom: 1rem;
+}
+
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.problem-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.problem-image {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1rem;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f5f9;
+}
+
+.problem-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.problem-card h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 0.75rem;
+}
+
+.problem-card p {
+  color: #4a5568;
+  line-height: 1.5;
+}
+
+/* Color-specific border styles */
+.problem-card.red {
+  border-top: 4px solid #f56565;
+}
+
+.problem-card.orange {
+  border-top: 4px solid #ed8936;
+}
+
+.problem-card.yellow {
+  border-top: 4px solid #ecc94b;
+}
+
+.problem-card.purple {
+  border-top: 4px solid #9f7aea;
+}
+
+.problem-card.indigo {
+  border-top: 4px solid #667eea;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .problem-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .problem-title {
+    font-size: 2rem;
+  }
+}
+
+/* Container */
+.problem-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Header */
+.problem-header h3 {
+  font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+  color: #0c0c0c;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.problem-header p {
+  color: #475569;
+  font-size: clamp(0.95rem, 1.8vw, 1.05rem);
+  max-width: 700px;
+  margin: 0 auto clamp(1.5rem, 3vw, 2.5rem);
+  line-height: 1.6;
+  font-weight: 400;
+}
+.problem-title {
+  font-size: clamp(1.5rem, 3.6vw, 1.625rem);
+    font-weight: 700;
+    line-height: 2rem;
+  
+  color: #222222;
+  line-height: 1.3;
+}
+/* Grid - More cards in compact layout */
+.problem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: clamp(1.25rem, 2.5vw, 1.75rem);
+  align-items: stretch;
+}
+
+/* Compact Card Design */
+.problem-card {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: clamp(1.5rem, 3vw, 1.75rem) clamp(1rem, 2.5vw, 1.25rem);
+  text-align: left;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 
+    0 2px 6px rgba(59, 130, 246, 0.04),
+    0 1px 2px rgba(59, 130, 246, 0.02);
+  border: 1px solid #f1f5f9;
+  cursor: default;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 180px;
+}
+
+.problem-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #3b82f6, #60a5fa, #3b82f6);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.problem-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    0 12px 25px rgba(59, 130, 246, 0.1),
+    0 5px 10px rgba(59, 130, 246, 0.05);
+  border-color: #dbeafe;
+  background: #fafcff;
+}
+
+.problem-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* Compact Emoji */
+.problem-emoji {
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+  margin-bottom: 0.75rem;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.problem-card:hover .problem-emoji {
+  transform: scale(1.05);
+}
+
+/* Compact Title */
+.problem-card h4 {
+  font-size: clamp(0.95rem, 2vw, 1.1rem);
+  font-weight: 600;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+/* Compact Description */
+.problem-card p {
+  color: #475569;
+  font-size: clamp(0.8rem, 1.6vw, 0.85rem);
+  line-height: 1.5;
+  font-weight: 400;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+/* Accent Colors - Compact Version */
+.problem-card.red:hover::before {
+  background: linear-gradient(90deg, #fca5a5, #f87171, #fca5a5);
+}
+
+.problem-card.orange:hover::before {
+  background: linear-gradient(90deg, #fdba74, #fb923c, #fdba74);
+}
+
+.problem-card.yellow:hover::before {
+  background: linear-gradient(90deg, #fde047, #eab308, #fde047);
+}
+
+.problem-card.purple:hover::before {
+  background: linear-gradient(90deg, #d8b4fe, #c084fc, #d8b4fe);
+}
+
+.problem-card.indigo:hover::before {
+  background: linear-gradient(90deg, #a5b4fc, #818cf8, #a5b4fc);
+}
+
+/* Hover background variations */
+.problem-card.red:hover {
+  background: linear-gradient(145deg, #fafcff, #fef2f2);
+}
+
+.problem-card.orange:hover {
+  background: linear-gradient(145deg, #fafcff, #fff7ed);
+}
+
+.problem-card.yellow:hover {
+  background: linear-gradient(145deg, #fafcff, #fefce8);
+}
+
+.problem-card.purple:hover {
+  background: linear-gradient(145deg, #fafcff, #faf5ff);
+}
+
+.problem-card.indigo:hover {
+  background: linear-gradient(145deg, #fafcff, #eef2ff);
+}
+
+/* Enhanced Grid for Better Layout */
+@media (min-width: 1024px) {
+  .problem-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .problem-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .problem-section {
+    padding: 2.5rem 1.25rem;
+  }
+  
+  .problem-grid {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+    gap: 1rem;
+  }
+  
+  .problem-card {
+    padding: 1.25rem 1rem;
+    border-radius: 0.875rem;
+    min-height: 160px;
+  }
+  
+  .problem-card:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 640px) {
+  .problem-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.875rem;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .problem-card {
+    padding: 1.25rem 0.875rem;
+    text-align: center;
+    min-height: 140px;
+  }
+  
+  .problem-emoji {
+    margin-bottom: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .problem-section {
+    padding: 2rem 1rem;
+  }
+  
+  .problem-grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    max-width: 320px;
+  }
+  
+  .problem-card {
+    padding: 1.25rem 1rem;
+    border-radius: 0.75rem;
+    min-height: 120px;
+  }
+  
+  .problem-emoji {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Reduced motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .problem-card,
+  .problem-card:hover,
+  .problem-emoji,
+  .problem-card:hover .problem-emoji {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Focus states for accessibility */
+.problem-card:focus-within {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Loading animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.problem-card {
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.problem-card:nth-child(1) { animation-delay: 0.1s; }
+.problem-card:nth-child(2) { animation-delay: 0.15s; }
+.problem-card:nth-child(3) { animation-delay: 0.2s; }
+.problem-card:nth-child(4) { animation-delay: 0.25s; }
+.problem-card:nth-child(5) { animation-delay: 0.3s; }
+
+.problem-title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.problem-title::after {
+  content: "";
+  position: absolute;
+  left: 3%;
+  bottom: 0;
+  width: 160px;        /* underline width */
+  height: 5px;         /* underline thickness */
+  background: #4a22fc; /* underline color */
+  border-radius: 4px;
+}

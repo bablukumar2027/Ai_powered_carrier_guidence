@@ -1,0 +1,227 @@
+/* RoleSelectionCards.css - Professional Light Design */
+
+.role-cards-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Header Styles */
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-titlee {
+  font-size: clamp(1.5rem, 3.6vw, 1.625rem);
+    font-weight: 700;
+    line-height: 2rem;
+  
+  color: #101621;
+  line-height: 1.3;
+}
+
+.accent-text {
+  color: #0c0b1a;
+  font-weight: 500;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+  color: #718096;
+}
+
+/* Cards Grid */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+/* Card Styles */
+.role-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 5px;
+  padding: 0;
+  transition: all 0.3s ease;
+  background: white;
+  height: fit-content;
+}
+
+.role-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08);
+}
+
+/* Card Header */
+.role-card-header {
+  padding: 2rem 2rem 1rem;
+  text-align: center;
+}
+
+.role-icon {
+  width: 0px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  color: white;
+}
+
+.role-icon--blue {
+  background: linear-gradient(135deg, lch(95.5% 1.58 277.56), hwb(220 96% 2%));
+}
+
+.role-icon--green {
+  background: linear-gradient(135deg, lch(95.5% 1.58 277.56), hwb(220 96% 2%));
+}
+
+.role-icon--purple {
+  background: linear-gradient(135deg, lch(95.5% 1.58 277.56), hwb(220 96% 2%));
+}
+
+.role-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a202c;
+  margin: 0;
+}
+
+/* Card Content */
+.role-card-content {
+  padding: 0 2rem 2rem;
+}
+
+.role-description {
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Features List */
+.role-features {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem 0;
+}
+
+.feature-item {
+  padding: 0.5rem 0;
+  color: #4a5568;
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.5;
+}
+
+.feature-item:before {
+  content: "•";
+  color: #3b82f6;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.role-card--green .feature-item:before {
+  color: #10b981;
+}
+
+.role-card--purple .feature-item:before {
+  color: #8b5cf6;
+}
+
+/* Button Styles */
+.role-button {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  color: white;
+  cursor: pointer;
+}
+
+.role-button--blue {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.role-button--blue:hover {
+  background: linear-gradient(135deg, #1d4ed8, #1e40af);
+  transform: translateY(-1px);
+}
+
+.role-button--green {
+  background: linear-gradient(135deg, #10b981, #047857);
+}
+
+.role-button--green:hover {
+  background: linear-gradient(135deg, #047857, #065f46);
+  transform: translateY(-1px);
+}
+
+.role-button--purple {
+  background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+}
+
+.role-button--purple:hover {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .section-titlee {
+    font-size: 2rem;
+  }
+  
+  .role-card-header {
+    padding: 1.5rem 1.5rem 1rem;
+  }
+  
+  .role-card-content {
+    padding: 0 1.5rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .role-cards-container {
+    padding: 1rem 0.5rem;
+  }
+  
+  .section-header {
+    margin-bottom: 2rem;
+  }
+}
+
+.section-titlee {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.section-titlee::after {
+  content: "";
+  position: absolute;
+  left: 2%;
+  bottom: 0;
+  width: 170px;        /* underline width */
+  height: 5px;         /* underline thickness */
+  background: #4a22fc; /* underline color */
+  border-radius: 4px;
+}
+
+.role-icon-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}

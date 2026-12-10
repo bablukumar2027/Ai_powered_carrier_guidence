@@ -1,0 +1,375 @@
+/* GovernmentSignup.css */
+
+.gov-signup-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 20px;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.gov-signup-container h2 {
+  text-align: center;
+  color: #1e40af;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Form Styling */
+.gov-signup-container form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+/* Section Headers */
+.gov-signup-container h3 {
+  color: #1e293b;
+  font-size: 1.4rem;
+  margin: 2.5rem 0 1.5rem 0;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  border-radius: 12px;
+  border-left: 5px solid #3b82f6;
+  position: relative;
+  font-weight: 600;
+}
+
+.gov-signup-container h3:first-of-type {
+  margin-top: 0;
+}
+
+/* Section-wise Color Coding */
+.gov-signup-container h3:nth-of-type(1) { /* Personal Details */
+  border-left-color: #10b981;
+  background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+}
+
+.gov-signup-container h3:nth-of-type(2) { /* Official Details */
+  border-left-color: #f59e0b;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+}
+
+.gov-signup-container h3:nth-of-type(3) { /* Documents */
+  border-left-color: #8b5cf6;
+  background: linear-gradient(135deg, #faf5ff, #f3e8ff);
+}
+
+.gov-signup-container h3:nth-of-type(4) { /* Work Info */
+  border-left-color: #ef4444;
+  background: linear-gradient(135deg, #fef2f2, #fee2e2);
+}
+
+.gov-signup-container h3:nth-of-type(5) { /* Access Level */
+  border-left-color: #06b6d4;
+  background: linear-gradient(135deg, #f0fdff, #cffafe);
+}
+
+.gov-signup-container h3:nth-of-type(6) { /* Security */
+  border-left-color: #84cc16;
+  background: linear-gradient(135deg, #f7fee7, #ecfccb);
+}
+
+/* Input and Select Styling */
+.gov-signup-container input[type="text"],
+.gov-signup-container input[type="email"],
+.gov-signup-container input[type="password"],
+.gov-signup-container input[type="number"],
+.gov-signup-container input[type="date"],
+.gov-signup-container select {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 8px 0 16px 0;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #ffffff;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.gov-signup-container input:focus,
+.gov-signup-container select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+  transform: translateY(-2px);
+}
+
+.gov-signup-container input:hover,
+.gov-signup-container select:hover {
+  border-color: #cbd5e1;
+}
+
+/* File Input Styling */
+.gov-signup-container input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 16px 0;
+  border: 2px dashed #cbd5e0;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.gov-signup-container input[type="file"]:hover {
+  border-color: #3b82f6;
+  background: #f0f9ff;
+  transform: translateY(-1px);
+}
+
+.gov-signup-container input[type="file"]::file-selector-button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: inherit;
+}
+
+.gov-signup-container input[type="file"]::file-selector-button:hover {
+  background: #2563eb;
+}
+
+/* Multi-select Styling */
+.gov-signup-container select[multiple] {
+  height: 120px;
+  padding: 12px;
+  background-image: none;
+}
+
+.gov-signup-container select[multiple] option {
+  padding: 10px 12px;
+  margin: 4px 0;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.gov-signup-container select[multiple] option:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+.gov-signup-container select[multiple] option:checked {
+  background: #1d4ed8;
+  color: white;
+}
+
+/* Checkbox Styling */
+.gov-signup-container label {
+  display: flex;
+  align-items: center;
+  margin: 20px 0;
+  cursor: pointer;
+  font-weight: 500;
+  color: #374151;
+  transition: color 0.3s ease;
+}
+
+.gov-signup-container label:hover {
+  color: #1f2937;
+}
+
+.gov-signup-container input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin-right: 12px;
+  cursor: pointer;
+  accent-color: #10b981;
+  border-radius: 6px;
+}
+
+/* Button Styling */
+.gov-signup-container button {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #1e40af, #3b82f6);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-top: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
+  font-family: inherit;
+  position: relative;
+  overflow: hidden;
+}
+
+.gov-signup-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.6);
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+}
+
+.gov-signup-container button:active {
+  transform: translateY(-1px);
+}
+
+.gov-signup-container button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.gov-signup-container button:hover::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* File Input Labels */
+.gov-signup-container label:not(:has(input[type="checkbox"])) {
+  display: block;
+  margin: 16px 0 6px 0;
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+/* Placeholder styling */
+.gov-signup-container ::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .gov-signup-container {
+    padding: 0 15px;
+    margin: 1rem auto;
+  }
+  
+  .gov-signup-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .gov-signup-container form {
+    padding: 1.5rem;
+    border-radius: 16px;
+  }
+  
+  .gov-signup-container h3 {
+    font-size: 1.2rem;
+    padding: 0.8rem 1rem;
+    margin: 2rem 0 1rem 0;
+  }
+  
+  .gov-signup-container input,
+  .gov-signup-container select {
+    padding: 12px 14px;
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+}
+
+/* Animation for form elements */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gov-signup-container input,
+.gov-signup-container select,
+.gov-signup-container button {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* Custom scrollbar for multi-select */
+.gov-signup-container select[multiple]::-webkit-scrollbar {
+  width: 8px;
+}
+
+.gov-signup-container select[multiple]::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.gov-signup-container select[multiple]::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.gov-signup-container select[multiple]::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Focus states for accessibility */
+.gov-signup-container input:focus-visible,
+.gov-signup-container select:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Optional file input text */
+.gov-signup-container input[type="file"]:not(:focus):placeholder-shown {
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Success state for checkbox when checked */
+.gov-signup-container input[type="checkbox"]:checked {
+  box-shadow: 0 0 0 2px #10b981;
+}
+
+/* Grid layout for better organization */
+@media (min-width: 1024px) {
+  .gov-signup-container form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 2rem;
+  }
+  
+  .gov-signup-container h3 {
+    grid-column: 1 / -1;
+  }
+  
+  .gov-signup-container label:has(input[type="checkbox"]),
+  .gov-signup-container button {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Loading state for button */
+.gov-signup-container button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.gov-signup-container button:disabled:hover {
+  transform: none;
+  box-shadow: none;
+}

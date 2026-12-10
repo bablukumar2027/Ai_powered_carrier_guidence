@@ -1,0 +1,292 @@
+/* =========================================
+   PREMIUM FOOTER (DESKTOP HORIZONTAL)
+========================================= */
+
+.footer-light {
+  background: #f5f7fa;
+  padding: 10px 0 10px;  /* TOP HEIGHT Reduced */
+  color: #1e293b;
+  border-top: 1px solid #e2e8f0;
+  font-family: "Inter", sans-serif;
+}
+
+/* MAIN FLEX WRAPPER */
+.footer-container {
+  max-width: 1300px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 50px;
+  padding: 0 30px;
+}
+
+/* ALL SECTIONS SAME LEVEL */
+.brand-section,
+.links-section,
+.newsletter-section {
+  margin-top: 20px;   /* was 80px → now compact */
+}
+
+/* =========================================
+   BRAND SECTION
+========================================= */
+.brand-section {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 45px;
+  height: 45px;
+}
+
+.logo-title {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.brand-description {
+  font-size: 15px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Contact Info */
+.contact-info {
+  margin-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #334155;
+  font-size: 14px;
+}
+
+.contact-icon {
+  color: #0f62fe;
+}
+
+/* =========================================
+   QUICK LINKS + QR
+========================================= */
+
+.links-section {
+  flex: 0.7;
+  min-width: 250px;
+}
+
+.links-section h3 {
+  font-size: 18px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+/* List */
+.links-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.link-item a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #334155;
+  padding: 5px 0;
+  transition: 0.25s;
+}
+
+.link-item a:hover {
+  color: #0f62fe;
+  transform: translateX(5px);
+}
+
+.link-bullet {
+  width: 6px;
+  height: 6px;
+  background: #0f62fe;
+  border-radius: 50%;
+}
+
+/* QR BOX — compact & aligned */
+/* QR BOX – keep same visual position but properly aligned */
+.qr-box {
+  margin-top: -130px;   /* SAME STYLE but slightly adjusted */
+  margin-left: 130px;   /* SAME POSITION FEEL */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* ensures perfect center alignment */
+  justify-content: center;
+}
+
+.qr-small {
+  width: 95px;
+}
+
+.qr-text {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #475569;
+}
+
+
+/* =========================================
+   CONTACT FORM
+========================================= */
+.newsletter-section {
+  flex: 1;
+  min-width: 330px;
+}
+
+.newsletter-section h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.newsletter-description {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 12px;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  background: white;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: #0f62fe;
+}
+
+.form-textarea {
+  min-height: 90px;
+}
+
+.submit-button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #0f62fe;
+  padding: 10px 16px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.submit-button:hover {
+  background: #0043ce;
+}
+
+/* =========================================
+   BOTTOM BAR
+========================================= */
+.footer-bottom {
+  margin-top: 25px;
+  padding: 15px 30px;
+  margin-left: 63px;
+  border-top: 1px solid #e2e8f0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-link {
+  width: 34px;
+  height: 34px;
+  background: #e2e8f0;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-link:hover {
+  background: #0f62fe;
+  color: white;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media (max-width: 1060px) {
+  .footer-container {
+    gap: 35px;
+  }
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    flex-direction: column;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+
+  .submit-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}

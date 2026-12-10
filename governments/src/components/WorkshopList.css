@@ -1,0 +1,276 @@
+.workshop-list-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.workshop-filters {
+  margin-bottom: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+}
+
+.workshop-filters h3 {
+  margin: 0 0 15px 0;
+  color: #2c3e50;
+  font-size: 1.2rem;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 20px;
+  border: 2px solid #3498db;
+  background: white;
+  color: #3498db;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  background: #3498db;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background: #3498db;
+  color: white;
+}
+
+.workshops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+.workshop-card {
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e9ecef;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.workshop-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.workshop-card.girls-support-card {
+  background: linear-gradient(135deg, #fff5f7 0%, #ffe0e6 100%);
+  border: 2px solid #ff6b9d;
+  border-radius: 20px;
+  padding: 25px;
+}
+
+.workshop-card.girls-support-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(255, 107, 157, 0.3);
+  border-color: #ff4d8a;
+}
+
+.workshop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.workshop-header h3 {
+  margin: 0;
+  color: #2c3e50;
+  font-size: 1.3rem;
+  font-weight: 600;
+  flex: 1;
+}
+
+.workshop-type {
+  background: #3498db;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.workshop-card.girls-support-card .workshop-header h3 {
+  color: #d63384;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.workshop-card.girls-support-card .workshop-type {
+  background: linear-gradient(135deg, #ff6b9d, #ff8e9e);
+  color: white;
+  font-weight: 600;
+  padding: 6px 14px;
+}
+
+.workshop-description {
+  color: #5a6c7d;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.workshop-info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #f1f3f4;
+}
+
+.info-item:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+.info-value {
+  color: #5a6c7d;
+  font-size: 0.9rem;
+  text-align: right;
+}
+
+.workshop-card.girls-support-card .info-label {
+  color: #d63384;
+  font-weight: 700;
+}
+
+.workshop-card.girls-support-card .info-value {
+  color: #8b5a6b;
+  font-weight: 500;
+}
+
+.girls-only-badge {
+  background: linear-gradient(135deg, #ff6b9d, #ff8e9e);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+.workshop-card.girls-support-card .girls-only-badge {
+  background: linear-gradient(135deg, #d63384, #ff6b9d);
+  padding: 12px 18px;
+  font-size: 1rem;
+  font-weight: 700;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(214, 51, 132, 0.3);
+}
+
+.workshop-skills {
+  margin-top: 15px;
+}
+
+.skills-label {
+  font-weight: 600;
+  color: #2c3e50;
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skill-tag {
+  background: #e8f4f8;
+  color: #3498db;
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid #d1e7f0;
+}
+
+.workshop-card.girls-support-card .skill-tag {
+  background: #ffe0e6;
+  color: #d63384;
+  border: 1px solid #ffb3c1;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  color: #5a6c7d;
+  font-size: 1.1rem;
+}
+
+.no-workshops {
+  text-align: center;
+  padding: 40px;
+  color: #5a6c7d;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+}
+
+.no-workshops p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .workshops-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .workshop-card {
+    padding: 20px;
+  }
+  
+  .workshop-card.girls-support-card {
+    padding: 20px;
+  }
+  
+  .workshop-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .workshop-header h3 {
+    font-size: 1.1rem;
+  }
+  
+  .workshop-card.girls-support-card .workshop-header h3 {
+    font-size: 1.2rem;
+  }
+  
+  .filter-buttons {
+    justify-content: center;
+  }
+}

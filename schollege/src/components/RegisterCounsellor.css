@@ -1,0 +1,270 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.registerCounsellorContainer {
+    font-family: 'Arial', sans-serif;
+    background: #808080;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+.registerCounsellorCard {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.backBtn {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: none;
+    border: none;
+    color: #ff8c00;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    padding: 0.5rem;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+.backBtn:hover {
+    background-color: rgba(255, 140, 0, 0.1);
+}
+
+.registerCounsellorTitle {
+    text-align: center;
+    color: #333;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    margin-top: 1rem;
+}
+
+.registerCounsellorForm {
+    display: flex;
+    flex-direction: column;
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.formGroup label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.formGroup input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.formGroup input:focus {
+    outline: none;
+    border-color: #ff8c00;
+    box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.1);
+}
+
+.formGroup input::placeholder {
+    color: #aaa;
+}
+
+.registerCounsellorBtn {
+    width: 100%;
+    padding: 0.875rem;
+    background: linear-gradient(135deg, #ffeb3b 0%, #ff8c00 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    margin-top: 1rem;
+}
+
+.registerCounsellorBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 140, 0, 0.3);
+}
+
+.registerCounsellorBtn:active {
+    transform: translateY(0);
+}
+
+.registerCounsellorBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.cancelEditBtn {
+    width: 100%;
+    padding: 0.875rem;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 0.5rem;
+}
+
+.cancelEditBtn:hover {
+    background: #5a6268;
+}
+
+/* Existing Counsellors Section */
+.existingCounsellors {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+}
+
+.existingCounsellors h3 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.counsellorList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.counsellorCard {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: box-shadow 0.2s;
+}
+
+.counsellorCard:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.counsellorInfo h4 {
+    color: #333;
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+.counsellorInfo p {
+    color: #666;
+    font-size: 0.85rem;
+    margin: 0.25rem 0;
+}
+
+.editBtn {
+    background: linear-gradient(135deg, #ffeb3b 0%, #ff8c00 100%);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: transform 0.2s;
+}
+
+.editBtn:hover {
+    transform: translateY(-1px);
+}
+
+.addMoreText {
+    color: #ff8c00;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+.formSectionTitle {
+    color: #333;
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.limitReached {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.limitReached p {
+    color: #856404;
+    margin: 0.5rem 0;
+    font-size: 0.95rem;
+}
+
+.errorMessage {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    text-align: center;
+    padding: 0.75rem;
+    background-color: rgba(231, 76, 60, 0.1);
+    border-radius: 5px;
+    border: 1px solid rgba(231, 76, 60, 0.2);
+}
+
+.successMessage {
+    color: #27ae60;
+    font-size: 0.9rem;
+    margin-top: 1rem;
+    text-align: center;
+    padding: 0.75rem;
+    background-color: rgba(39, 174, 96, 0.1);
+    border-radius: 5px;
+    border: 1px solid rgba(39, 174, 96, 0.2);
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .registerCounsellorContainer {
+        padding: 1rem;
+    }
+    
+    .registerCounsellorCard {
+        padding: 2rem 1.5rem;
+    }
+    
+    .registerCounsellorTitle {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,529 @@
+/* MotivationalQuizResult.css - Modern, Friendly, Student-Focused Design */
+
+:root {
+  --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --success-gradient: linear-gradient(135deg, #4ecdc4 0%, #44a08d 100%);
+  --warning-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  --excellent-gradient: linear-gradient(135deg, #96ceb4 0%, #88d8b0 100%);
+  --card-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --hover-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  --border-radius: 20px;
+  --border-radius-sm: 12px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.motivational-quiz-result {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background decoration */
+.motivational-quiz-result::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(102, 126, 234, 0.05) 0%, transparent 70%);
+  animation: float 20s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  33% { transform: translate(30px, -30px) rotate(120deg); }
+  66% { transform: translate(-20px, 20px) rotate(240deg); }
+}
+
+/* Header Section */
+.result-header {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.celebration-emoji {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-20px); }
+  60% { transform: translateY(-10px); }
+}
+
+.result-header h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: var(--primary-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #718096;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Progress Section */
+.progress-section {
+  background: white;
+  border-radius: var(--border-radius);
+  padding: 40px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.performance-display {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.performance-emoji {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.performance-label {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  font-family: 'Poppins', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.performance-description {
+  font-size: 1.1rem;
+  color: #4a5568;
+  font-weight: 500;
+  font-style: italic;
+}
+
+/* Progress Bar */
+.progress-bar-container {
+  width: 100%;
+  height: 20px;
+  background: #f1f3f5;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 2s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-bar-fill::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.3) 50%, 
+    transparent 100%);
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes progressFill {
+  from { width: 0; }
+}
+
+/* Performance label styling moved to .performance-display above */
+
+/* Motivation Section */
+.motivation-section {
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.motivation-card {
+  background: linear-gradient(135deg, #fff 0%, #f8f9ff 100%);
+  border-radius: var(--border-radius);
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+}
+
+.motivation-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: var(--border-radius);
+  padding: 2px;
+  background: var(--primary-gradient);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+}
+
+.motivation-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.motivation-text {
+  font-size: 1.3rem;
+  color: #2d3748;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Learning Insights Section */
+.insights-section {
+  margin-bottom: 30px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-out;
+  position: relative;
+  z-index: 1;
+}
+
+.insights-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.insights-section h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.insight-card {
+  background: white;
+  border-radius: var(--border-radius-sm);
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #667eea;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  transition: var(--transition);
+}
+
+.insight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--hover-shadow);
+}
+
+.insight-icon {
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.insight-card p {
+  font-size: 1rem;
+  color: #4a5568;
+  line-height: 1.6;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Subject Performance Section */
+.subject-performance-section {
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.subject-performance-section h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.subject-card {
+  background: white;
+  border-radius: var(--border-radius-sm);
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: var(--transition);
+}
+
+.subject-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--hover-shadow);
+}
+
+.subject-info {
+  position: relative;
+}
+
+.subject-info h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d3748;
+  margin-bottom: 15px;
+}
+
+.subject-performance-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.subject-emoji {
+  font-size: 1.5rem;
+}
+
+.subject-label {
+  font-size: 1rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.subject-progress {
+  width: 100%;
+  height: 6px;
+  background: #f1f3f5;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.subject-progress-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 1.5s ease-out;
+}
+
+/* Continue Section */
+.continue-section {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.continue-btn {
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  padding: 18px 40px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 20px rgba(102, 126, 234, 0.3);
+  font-family: 'Poppins', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.continue-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.4);
+}
+
+.continue-btn:active {
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .motivational-quiz-result {
+    padding: 30px 15px;
+    margin: 15px;
+    border-radius: 15px;
+  }
+  
+  .result-header h1 {
+    font-size: 2rem;
+  }
+  
+  .celebration-emoji {
+    font-size: 3rem;
+  }
+  
+  .progress-section {
+    padding: 30px 20px;
+  }
+  
+  .performance-emoji {
+    font-size: 3rem;
+  }
+  
+  .performance-label {
+    font-size: 2rem;
+  }
+  
+  .motivation-text {
+    font-size: 1.1rem;
+  }
+  
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .subject-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .continue-btn {
+    width: 100%;
+    max-width: 300px;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .motivational-quiz-result {
+    padding: 20px 10px;
+    margin: 10px;
+  }
+  
+  .result-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .celebration-emoji {
+    font-size: 2.5rem;
+  }
+  
+  .progress-section {
+    padding: 25px 15px;
+  }
+  
+  .performance-emoji {
+    font-size: 2.5rem;
+  }
+  
+  .motivation-card {
+    padding: 20px;
+  }
+  
+  .insight-card {
+    padding: 20px;
+  }
+  
+  .subject-card {
+    padding: 15px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .motivational-quiz-result {
+    box-shadow: none;
+    background: white;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  .continue-section {
+    display: none;
+  }
+  
+  .motivational-quiz-result::before {
+    display: none;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .motivational-quiz-result {
+    background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+  }
+  
+  .progress-section,
+  .motivation-card,
+  .insight-card,
+  .subject-card {
+    background: #2d3748;
+    color: #f7fafc;
+  }
+  
+  .result-header h1,
+  .performance-label,
+  .insights-section h3,
+  .subject-performance-section h3,
+  .subject-info h4 {
+    color: #f7fafc;
+  }
+  
+  .subtitle,
+  .motivation-text,
+  .insight-card p {
+    color: #e2e8f0;
+  }
+}

@@ -1,0 +1,381 @@
+/* ---------- MAIN WRAPPER ---------- */
+.ai-resume-analyzer {
+  width: 100%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* ---------- HEADER AREA ---------- */
+.analyzer-header {
+  text-align: center;
+  position: relative;
+  padding: 40px 20px 20px;
+  background: white;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.analyzer-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  color: #1f2937;
+}
+
+.analyzer-header p {
+  color: #6b7280;
+}
+
+/* Back Button */
+.back-btn {
+  padding: 8px 16px;
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  color: #374151;
+  font-weight: 600;
+}
+
+.back-btn:hover {
+  background: #e5e7eb;
+}
+
+/* ---------- CONTAINERS ---------- */
+.step-container, 
+.suggestions-container, 
+.upload-container, 
+.analysis-container,
+.sample-resumes-section,
+.internships-section {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+/* Section Headers */
+.step-header, .suggestions-header, .upload-header, .analysis-header, .section-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.step-header h2, .section-header h2, .suggestions-header h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* ---------- STEP 1: ROLES GRID ---------- */
+.roles-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.role-card {
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 160px;
+  text-align: center;
+}
+
+.role-card:hover {
+  background: #f0f9ff;
+  border-color: #0ea5e9;
+  transform: translateY(-2px);
+}
+
+/* ---------- STEP 2: SUGGESTIONS ---------- */
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.suggestion-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 8px;
+  border-left: 4px solid #0ea5e9;
+}
+
+.suggestion-number {
+  background: #0ea5e9;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* ---------- STEP 3: UPLOAD ---------- */
+.upload-area {
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+  padding: 3rem;
+  text-align: center;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.upload-area:hover {
+  border-color: #0ea5e9;
+  background: #f0f9ff;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.file-details {
+  margin-top: 1.5rem;
+  text-align: center;
+  padding: 1rem;
+  background: #f0f9ff;
+  border: 1px solid #0ea5e9;
+  border-radius: 8px;
+}
+
+/* ---------- STEP 4: ANALYSIS ---------- */
+.score-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  background: #f8fafc;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+}
+
+.score-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-text {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.improvements-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.improvement-item {
+  display: flex;
+  gap: 0.8rem;
+  padding: 0.8rem;
+  background: #fff;
+  border: 1px solid #fee2e2;
+  border-radius: 8px;
+  color: #374151;
+}
+
+/* ---------- BUTTONS ---------- */
+.skip-btn, .upload-resume-btn, .analyze-btn, .restart-btn, .toggle-resume-btn, .apply-btn, .download-btn {
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.upload-resume-btn, .analyze-btn, .apply-btn, .toggle-resume-btn {
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: white;
+}
+.upload-resume-btn:hover, .analyze-btn:hover, .apply-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(14, 165, 233, 0.3);
+}
+
+.skip-btn, .restart-btn {
+  background: transparent;
+  border: 2px solid #e2e8f0;
+  color: #6b7280;
+}
+.skip-btn:hover { background: #f8fafc; }
+
+.download-btn {
+  background: #3b82f6;
+  color: white;
+  font-size: 0.85rem;
+  padding: 0.5rem 1rem;
+}
+
+.step-actions, .suggestions-actions, .upload-actions, .analysis-actions, .sample-resume-toggle {
+  text-align: center;
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* ---------- HORIZONTAL GRID LAYOUT (THE FIX) ---------- */
+
+/* 1. Resume Templates Grid */
+.resumes-grid {
+  display: grid;
+  /* Auto-fill creates as many columns as fit */
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  margin-top: 1.5rem;
+}
+
+/* 2. Internships Grid */
+.internships-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+/* Common Card Styling */
+.resume-card, 
+.internship-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+  height: 100%; /* Ensures equal height in row */
+}
+
+.resume-card:hover, .internship-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  border-color: #3b82f6;
+}
+
+/* Internship Specifics */
+.internship-header h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.company-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #0369a1;
+  margin-bottom: 1rem;
+}
+
+.internship-details {
+  font-size: 0.9rem;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+.detail-item {
+  margin-bottom: 0.3rem;
+  display: flex;
+  gap: 8px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 1rem;
+}
+
+.skill-tag {
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+}
+
+/* Resume Specifics */
+.resume-preview {
+  height: 140px;
+  background: #e5e7eb;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.category-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: rgba(59, 130, 246, 0.9);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+}
+
+.resume-stats {
+  display: flex;
+  gap: 10px;
+  font-size: 0.8rem;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* ---------- LOADING & RESPONSIVE ---------- */
+.loading-state, .loading-suggestions {
+  text-align: center;
+  padding: 2rem;
+}
+.spinner {
+  width: 40px; height: 40px;
+  border: 4px solid #f3f4f6;
+  border-top-color: #3b82f6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 600px) {
+  .resumes-grid, .internships-grid {
+    grid-template-columns: 1fr; /* Stack on mobile */
+  }
+  .score-section {
+    flex-direction: column;
+    text-align: center;
+  }
+}

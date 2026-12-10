@@ -1,0 +1,92 @@
+.career-flowchart {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.flowchart-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.flowchart-header h1 {
+  color: #2c3e50;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.flowchart-header p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+.flowchart-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.flowchart-node {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  min-width: 200px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.flowchart-node:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.flowchart-node.start {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.flowchart-node.end {
+  background: linear-gradient(135deg, #fc466b 0%, #3f5efb 100%);
+}
+
+.flowchart-node h3,
+.flowchart-node h4 {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+}
+
+.flowchart-node p {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.flowchart-branches {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.branch {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .flowchart-branches {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .flowchart-node {
+    min-width: 150px;
+  }
+  
+  .flowchart-header h1 {
+    font-size: 2rem;
+  }
+}

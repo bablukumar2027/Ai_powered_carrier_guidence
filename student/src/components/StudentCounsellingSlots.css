@@ -1,0 +1,37 @@
+.counselling-hub {
+  display: flex;
+  width: 100%;
+  min-height: 90vh;
+}
+
+.sidebar {
+  width: 240px;
+  padding: 20px;
+  background: #f1f5f9;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: none;
+  background: #e2e8f0;
+  cursor: pointer;
+  text-align: left;
+  font-size: 15px;
+  border-radius: 6px;
+}
+
+.main-panel {
+  flex: 1;
+  padding: 20px;
+}
+
+.slot-card {
+  background: #fff;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}

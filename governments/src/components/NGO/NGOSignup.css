@@ -1,0 +1,418 @@
+/* NGOSignup.css */
+
+.ngo-signup-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 20px;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+}
+
+.ngo-signup-container h2 {
+  text-align: center;
+  color: #059669;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #059669, #10b981);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Form Styling */
+.ngo-signup-container form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+/* Section Headers */
+.ngo-signup-container h3 {
+  color: #1e293b;
+  font-size: 1.4rem;
+  margin: 2.5rem 0 1.5rem 0;
+  padding: 1rem 1.5rem;
+  background: linear-gradient(135deg, #f8fafc, #f1f5f9);
+  border-radius: 12px;
+  border-left: 5px solid #10b981;
+  position: relative;
+  font-weight: 600;
+}
+
+.ngo-signup-container h3:first-of-type {
+  margin-top: 0;
+}
+
+/* Section-wise Color Coding */
+.ngo-signup-container h3:nth-of-type(1) { /* Personal Details */
+  border-left-color: #10b981;
+  background: linear-gradient(135deg, #f0fdf4, #dcfce7);
+}
+
+.ngo-signup-container h3:nth-of-type(2) { /* NGO Details */
+  border-left-color: #f59e0b;
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+}
+
+.ngo-signup-container h3:nth-of-type(3) { /* Documents */
+  border-left-color: #8b5cf6;
+  background: linear-gradient(135deg, #faf5ff, #f3e8ff);
+}
+
+.ngo-signup-container h3:nth-of-type(4) { /* Skills & Work Area */
+  border-left-color: #ef4444;
+  background: linear-gradient(135deg, #fef2f2, #fee2e2);
+}
+
+.ngo-signup-container h3:nth-of-type(5) { /* Security */
+  border-left-color: #06b6d4;
+  background: linear-gradient(135deg, #f0fdff, #cffafe);
+}
+
+/* Input and Select Styling */
+.ngo-signup-container input[type="text"],
+.ngo-signup-container input[type="email"],
+.ngo-signup-container input[type="password"],
+.ngo-signup-container input[type="number"],
+.ngo-signup-container input[type="date"],
+.ngo-signup-container select,
+.ngo-signup-container textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 8px 0 16px 0;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #ffffff;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.ngo-signup-container input:focus,
+.ngo-signup-container select:focus,
+.ngo-signup-container textarea:focus {
+  outline: none;
+  border-color: #10b981;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.1);
+  transform: translateY(-2px);
+}
+
+.ngo-signup-container input:hover,
+.ngo-signup-container select:hover,
+.ngo-signup-container textarea:hover {
+  border-color: #cbd5e1;
+}
+
+/* Textarea Specific Styling */
+.ngo-signup-container textarea {
+  min-height: 80px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+/* File Input Styling */
+.ngo-signup-container input[type="file"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 16px 0;
+  border: 2px dashed #cbd5e0;
+  border-radius: 12px;
+  background: #f8fafc;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.ngo-signup-container input[type="file"]:hover {
+  border-color: #10b981;
+  background: #f0fdf4;
+  transform: translateY(-1px);
+}
+
+.ngo-signup-container input[type="file"]::file-selector-button {
+  background: #10b981;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: inherit;
+  font-weight: 500;
+}
+
+.ngo-signup-container input[type="file"]::file-selector-button:hover {
+  background: #059669;
+}
+
+/* Multi-select Styling */
+.ngo-signup-container select[multiple] {
+  height: 120px;
+  padding: 12px;
+  background-image: none;
+}
+
+.ngo-signup-container select[multiple] option {
+  padding: 10px 12px;
+  margin: 4px 0;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.ngo-signup-container select[multiple] option:hover {
+  background: #10b981;
+  color: white;
+}
+
+.ngo-signup-container select[multiple] option:checked {
+  background: #059669;
+  color: white;
+}
+
+/* Labels for File Inputs and Multi-selects */
+.ngo-signup-container label:not(:has(input[type="checkbox"])) {
+  display: block;
+  margin: 16px 0 6px 0;
+  font-weight: 600;
+  color: #475569;
+  font-size: 0.95rem;
+}
+
+/* Button Styling */
+.ngo-signup-container button {
+  width: 100%;
+  padding: 18px;
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-top: 2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+  font-family: inherit;
+  position: relative;
+  overflow: hidden;
+}
+
+.ngo-signup-container button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(16, 185, 129, 0.6);
+  background: linear-gradient(135deg, #047857, #059669);
+}
+
+.ngo-signup-container button:active {
+  transform: translateY(-1px);
+}
+
+.ngo-signup-container button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.ngo-signup-container button:hover::after {
+  width: 300px;
+  height: 300px;
+}
+
+/* Placeholder styling */
+.ngo-signup-container ::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+  font-style: italic;
+}
+
+/* Grid Layout for Better Organization */
+.ngo-signup-container .form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .ngo-signup-container {
+    padding: 0 15px;
+    margin: 1rem auto;
+  }
+  
+  .ngo-signup-container h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .ngo-signup-container form {
+    padding: 1.5rem;
+    border-radius: 16px;
+  }
+  
+  .ngo-signup-container h3 {
+    font-size: 1.2rem;
+    padding: 0.8rem 1rem;
+    margin: 2rem 0 1rem 0;
+  }
+  
+  .ngo-signup-container input,
+  .ngo-signup-container select,
+  .ngo-signup-container textarea {
+    padding: 12px 14px;
+    font-size: 16px; /* Prevent zoom on iOS */
+  }
+}
+
+/* Animation for form elements */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ngo-signup-container input,
+.ngo-signup-container select,
+.ngo-signup-container textarea,
+.ngo-signup-container button {
+  animation: fadeInUp 0.5s ease-out;
+}
+
+/* Custom scrollbar for multi-select */
+.ngo-signup-container select[multiple]::-webkit-scrollbar {
+  width: 8px;
+}
+
+.ngo-signup-container select[multiple]::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.ngo-signup-container select[multiple]::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.ngo-signup-container select[multiple]::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Focus states for accessibility */
+.ngo-signup-container input:focus-visible,
+.ngo-signup-container select:focus-visible,
+.ngo-signup-container textarea:focus-visible {
+  outline: 2px solid #10b981;
+  outline-offset: 2px;
+}
+
+/* Character Counter for Limited Fields */
+.char-counter {
+  font-size: 0.8rem;
+  color: #64748b;
+  text-align: right;
+  margin-top: -12px;
+  margin-bottom: 16px;
+}
+
+.char-counter.near-limit {
+  color: #f59e0b;
+}
+
+.char-counter.exceeded {
+  color: #ef4444;
+}
+
+/* Optional field indicator */
+.optional-field::after {
+  content: " (Optional)";
+  color: #94a3b8;
+  font-weight: normal;
+  font-style: italic;
+}
+
+/* Success state for validated fields */
+.ngo-signup-container input:valid:not(:placeholder-shown) {
+  border-color: #10b981;
+}
+
+.ngo-signup-container input:invalid:not(:placeholder-shown) {
+  border-color: #ef4444;
+}
+
+/* Loading state for button */
+.ngo-signup-container button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.ngo-signup-container button:disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* NGO Theme Colors */
+.ngo-theme-primary {
+  color: #059669;
+}
+
+.ngo-theme-bg {
+  background-color: #f0fdf4;
+}
+
+.ngo-theme-border {
+  border-color: #10b981;
+}
+
+/* File Upload Preview Area */
+.file-preview {
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+.file-preview::before {
+  content: "📄 ";
+}
+
+/* Multi-select Info Text */
+.multi-select-info {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: -8px;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+/* Section Transitions */
+.ngo-signup-container h3 {
+  transition: all 0.3s ease;
+}
+
+.ngo-signup-container h3:hover {
+  transform: translateX(5px);
+}
